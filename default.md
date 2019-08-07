@@ -1,4 +1,4 @@
-## Screenshots
+## Screenshots of default colorscheme
 Feel free to add your screenshots!
 **gruvbox-dark-hard**
 ![gruvbox-dark-hard](https://raw.githubusercontent.com/wiki/theova/base16-qutebrowser/screenshots/gruvbox-dark-hard.png "gruvbox-dark-hard")
